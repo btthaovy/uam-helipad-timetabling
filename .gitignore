@@ -1,0 +1,29 @@
+# build products
+stage2_timetabling/hga/uam_hybrid_ga
+*.o
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Gurobi / editor files
+gurobi.log
+*.lp
+.vscode/
+.idea/
+*.swp
+.DS_Store
+# lock files of Excel / LibreOffice while an .xlsx is open
+~$*
+.~lock.*#
+# raw Stage-2 runs (schedules per epsilon, logs)
+stage2_timetabling/runs/
+# extra files written when Stage 1 is re-run (maps, other scenarios)
+stage1_vertipad_selection/results/outputs_*/selected_vertiports_map.html
+# extra figure drawn by fig_scenarios.py (network statistics, not a paper figure)
+stage2_timetabling/results/figures/fig_scenario_network_vs_outcome.png
+# analysis scripts (tables and figures), kept locally
+stage2_timetabling/analysis/
+# shell run scripts, kept locally
+*.sh

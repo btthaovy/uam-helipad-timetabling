@@ -1,0 +1,11 @@
+# Python >= 3.10. Gurobi (gurobipy) needs a licence; the paper used Gurobi 11.0.
+gurobipy
+numpy
+pandas
+openpyxl
+matplotlib
+pyyaml
+shapely
+pyproj
+requests
+folium

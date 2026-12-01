@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+
+    \caption{\textbf{Summary of comparison results between the Exact MILP and HGA algorithms}}
+    \label{tab:combined_results}
+    \footnotesize 
+    \setlength{\tabcolsep}{4pt} 
+    
+    \begin{tabular}{lcccccccc}
+        \toprule
+        \multirow{2}{*}{\textbf{eps}} & \multicolumn{2}{c}{\textbf{Exact MILP}} & \multicolumn{2}{c}{\textbf{HGA Stats (Mean $\pm$ Std)}} & \multicolumn{4}{c}{\textbf{HGA Best Seed \& Gap}} \\
+        \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-9}
+        & Flights & Dist (km) & Flights & Dist (km) & Flights & Dist (km) & Gap (km) & Gap (\%) \\
+        \midrule
+        0 & 640 & 10801.2 & 633.6 $\pm$ 2.1 & 10504.0 $\pm$ 116.9 & 631 & 10644.0 & 157.2 & 1.46 \\
+        1 & 627 & 11358.3 & 626.9 $\pm$ 2.5 & 10827.9 $\pm$ 134.9 & 622 & 11021.9 & 336.4 & 2.96 \\
+        2 & 612 & 11339.6 & 621.0 $\pm$ 2.3 & 11165.2 $\pm$ 124.4 & 622 & 11208.3 & 131.3 & 1.16 \\
+        3 & 604 & 11883.2 & 617.3 $\pm$ 2.7 & 11324.0 $\pm$ 122.7 & 616 & 11416.4 & 466.8 & 3.93 \\
+        4 & 600 & 12090.7 & 614.8 $\pm$ 2.4 & 11444.8 $\pm$ 136.0 & 612 & 11574.7 & 516.0 & 4.27 \\
+        5 & 600 & 12055.8 & 612.9 $\pm$ 2.6 & 11493.3 $\pm$ 113.3 & 614 & 11578.0 & 477.8 & 3.96 \\
+        6 & 600 & 12085.6 & 610.4 $\pm$ 2.4 & 11611.4 $\pm$ 127.5 & 611 & 11636.0 & 449.6 & 3.72 \\
+        7 & 602 & 12048.4 & 609.1 $\pm$ 2.4 & 11635.2 $\pm$ 112.5 & 606 & 11898.5 & 149.9 & 1.24 \\
+        8 & 603 & 12091.2 & 609.3 $\pm$ 2.4 & 11613.1 $\pm$ 124.4 & 609 & 11687.8 & 403.4 & 3.34 \\
+        9 & 601 & 12078.4 & 608.5 $\pm$ 2.4 & 11644.2 $\pm$ 136.9 & 605 & 11746.9 & 331.5 & 2.74 \\
+        10 & 605 & 11980.8 & 608.4 $\pm$ 2.5 & 11616.9 $\pm$ 121.1 & 609 & 11604.2 & 376.6 & 3.14 \\
+        \midrule
+        \textbf{Average} & 608.5 & 11801.2 & 615.7 $\pm$ 2.4 & 11352.7 $\pm$ 124.6 & 614.3 & 11456.1 & 345.1 & 2.90 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

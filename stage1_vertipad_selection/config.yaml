@@ -1,0 +1,40 @@
+# Vertiport location model configuration
+# All spatial parameters in km unless noted otherwise.
+
+paths:
+  helipad_xlsx: "data/helipad_data.xlsx"
+  population_xlsx: "data/population_density.xlsx"
+  hospital_csv: "data/hospital_location.csv"
+  restricted_zones_xlsx: "data/restricted_zones_P73_2026.xlsx"   # RK P73, AIP ENR 5.1 (AIRAC AIP AMDT 6/26)
+  gu_boundary_url: "https://raw.githubusercontent.com/southkorea/seoul-maps/master/juso/2015/json/seoul_municipalities_geo_simple.json"
+  data_dir: "data"
+
+grid:
+  cell_size_m: 400        # demand grid I resolution
+
+model: #note from 40, D_min=1
+  P: 20                   # max number of helipads upgraded to vertiports
+  R_cov_km: 3.0            # max service coverage radius
+  D_min_km: 1.5            # min separation between two selected vertiports (confirmed feasible: max 32 candidates)
+  omega_radius_m: 400      # radius of approach/departure corridor Omega_j used for R_j
+  N_max_dBA: 65.0           # max permissible noise at noise-sensitive locations
+  L_src_dBA: 72.0           # eVTOL source noise level at 100 m reference (realistic eVTOL, not helicopter)
+  n_urban: 2.6              # urban path-loss decay exponent (>2 = extra attenuation from high-rise shielding/scattering vs. free-field)
+  alpha_atm: 0.0          # atmospheric absorption coefficient, dB/m
+
+noise_sensitive:
+  # K = medical facilities from hospital_location.csv, filtered by 병원분류 code.
+  # A = 종합병원 (general/comprehensive hospital), B = 병원 (hospital) — the two
+  # largest facility categories; excludes clinics (C, G, N, ...).
+  include_codes:
+    - "A"
+    - "B"
+
+restricted_zones:
+  # J_restricted source: restricted_zones.xlsx (name, lat, lon, radius_km per row).
+  # A helipad is restricted if it falls within radius_km of any row.
+
+pareto:
+  n_eps2: 10                 # number of epsilon steps for ground risk objective
+  n_eps3: 10                 # number of epsilon steps for noise objective
+  time_limit_sec: 200       # Gurobi per-solve time limit
