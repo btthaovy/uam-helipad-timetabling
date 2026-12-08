@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper below (under review)."
+message: "If you use this code or data, please cite the paper below."
 title: "uam-helipad-timetabling"
 repository-code: "https://github.com/btthaovy/uam-helipad-timetabling"
 license: MIT
@@ -31,5 +31,4 @@ preferred-citation:
   conference:
     name: "Transportation Research Board 106th Annual Meeting"
     city: "Washington, D.C."
-  status: submitted
   year: 2027

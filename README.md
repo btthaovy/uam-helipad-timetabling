@@ -88,19 +88,20 @@ python stage2_timetabling/exact_milp/epsilon_time_expanded.py
 
 ## Citation
 
-If you use this code or data, please cite (under review):
+If you use this code or data, please cite:
 
 > T.T.V. Bui, Y. Dou, C. Kwon, Y. Yoon, Y. Zhang. Repurposing Existing Helipads for
 > Scheduled Urban Air Mobility: An Optimization Framework for Vertipad Selection and
 > Timetable Design. *Transportation Research Board 106th Annual Meeting*,
-> Washington, D.C., 2027. **Under review.**
+> Washington, D.C., 2027.
 
 ```bibtex
-@unpublished{bui2027helipad,
-  author = {Bui, Thi Thao Vy and Dou, Yantong and Kwon, Changhyun and Yoon, Yoonjin and Zhang, Yu},
-  title  = {Repurposing Existing Helipads for Scheduled Urban Air Mobility: An Optimization
-            Framework for Vertipad Selection and Timetable Design},
-  note   = {Transportation Research Board 106th Annual Meeting, Washington, D.C. Under review},
-  year   = {2027}
+@inproceedings{bui2027helipad,
+  author    = {Bui, Thi Thao Vy and Dou, Yantong and Kwon, Changhyun and Yoon, Yoonjin and Zhang, Yu},
+  title     = {Repurposing Existing Helipads for Scheduled Urban Air Mobility: An Optimization
+               Framework for Vertipad Selection and Timetable Design},
+  booktitle = {Transportation Research Board 106th Annual Meeting},
+  address   = {Washington, D.C.},
+  year      = {2027}
 }
 ```
