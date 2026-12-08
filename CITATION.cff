@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below (under review)."
+title: "uam-helipad-timetabling"
+repository-code: "https://github.com/btthaovy/uam-helipad-timetabling"
+license: MIT
+authors:
+  - family-names: Bui
+    given-names: Thi Thao Vy
+  - family-names: Dou
+    given-names: Yantong
+  - family-names: Kwon
+    given-names: Changhyun
+  - family-names: Yoon
+    given-names: Yoonjin
+  - family-names: Zhang
+    given-names: Yu
+preferred-citation:
+  type: conference-paper
+  title: "Repurposing Existing Helipads for Scheduled Urban Air Mobility: An Optimization Framework for Vertipad Selection and Timetable Design"
+  authors:
+    - family-names: Bui
+      given-names: Thi Thao Vy
+    - family-names: Dou
+      given-names: Yantong
+    - family-names: Kwon
+      given-names: Changhyun
+    - family-names: Yoon
+      given-names: Yoonjin
+    - family-names: Zhang
+      given-names: Yu
+  conference:
+    name: "Transportation Research Board 106th Annual Meeting"
+    city: "Washington, D.C."
+  status: submitted
+  year: 2027

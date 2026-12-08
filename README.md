@@ -85,3 +85,22 @@ python stage2_timetabling/exact_milp/epsilon_time_expanded.py
   eVTOL measurements; the noise objective is a comparative metric.
 - The 40-vertipad topology runs in `results/` were made with an earlier build of
   the HGA.
+
+## Citation
+
+If you use this code or data, please cite (under review):
+
+> T.T.V. Bui, Y. Dou, C. Kwon, Y. Yoon, Y. Zhang. Repurposing Existing Helipads for
+> Scheduled Urban Air Mobility: An Optimization Framework for Vertipad Selection and
+> Timetable Design. *Transportation Research Board 106th Annual Meeting*,
+> Washington, D.C., 2027. **Under review.**
+
+```bibtex
+@unpublished{bui2027helipad,
+  author = {Bui, Thi Thao Vy and Dou, Yantong and Kwon, Changhyun and Yoon, Yoonjin and Zhang, Yu},
+  title  = {Repurposing Existing Helipads for Scheduled Urban Air Mobility: An Optimization
+            Framework for Vertipad Selection and Timetable Design},
+  note   = {Transportation Research Board 106th Annual Meeting, Washington, D.C. Under review},
+  year   = {2027}
+}
+```
